@@ -1,0 +1,78 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# ======================
+# Node.js
+# ======================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ======================
+# IDE
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# ML / YOLO outputs
+# ======================
+runs/
+*.pt
+*.pth
+
+# ======================
+# Data files
+# ======================
+*.csv
+*.db
+*.sqlite3
+*.parquet
+
+# ======================
+# environment variables
+# ======================
+.env
+
+# ======================
+# Model training + datasets
+# ======================
+backend/models_training/m5_forecasting_accuracy_dataset/
+backend/models_training/walmart_sales_forecast_dataset/
+backend/models_training/processed_chunks/
+
+# ML datasets
+*.csv
+*.pkl
+
+*.png
+

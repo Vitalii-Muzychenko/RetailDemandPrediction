@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+pandas
+python-multipart
+xgboost
+lightgbm
+statsmodels
+scikit-learn
